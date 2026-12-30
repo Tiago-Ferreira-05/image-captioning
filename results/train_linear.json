@@ -1,0 +1,29 @@
+{
+  "best_config": {
+    "model": "linear",
+    "optimizer": "sgd",
+    "lr": 0.001,
+    "scheduler": "none",
+    "momentum": 0,
+    "weight_decay": 0,
+    "batch_size": 64,
+    "normalize": true,
+    "flip": false,
+    "patience": null
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train_accs": [
+    0.45369231700897217,
+    0.4216923117637634,
+    0.4093846082687378
+  ],
+  "test_accs": [
+    0.2630000114440918,
+    0.27300000190734863,
+    0.26499998569488525
+  ]
+}

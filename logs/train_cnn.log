@@ -1,0 +1,149 @@
+Using cuda device
+start config: best val accuracy 0.1390
+
+====== CNN search pass 1 ======
+depth = 2: best val accuracy 0.1390 (epoch 17)
+depth = 3: best val accuracy 0.1150 (epoch 8)
+depth = 4: best val accuracy 0.1010 (epoch 1)
+-> keep depth = 2
+width = 16: best val accuracy 0.1390 (epoch 17)
+width = 32: best val accuracy 0.1700 (epoch 21)
+width = 64: best val accuracy 0.2270 (epoch 38)
+-> keep width = 64
+dropout = 0: best val accuracy 0.2270 (epoch 38)
+dropout = 0.1: best val accuracy 0.2240 (epoch 38)
+dropout = 0.3: best val accuracy 0.2400 (epoch 40)
+-> keep dropout = 0.3
+activation = relu: best val accuracy 0.2400 (epoch 40)
+activation = tanh: best val accuracy 0.2060 (epoch 32)
+activation = sigmoid: best val accuracy 0.1000 (epoch 1)
+-> keep activation = relu
+pass 1 raised the best val accuracy by 0.1010
+
+====== CNN search pass 2 ======
+optimizer = sgd: best val accuracy 0.2400 (epoch 40)
+optimizer = adam: best val accuracy 0.5180 (epoch 37)
+-> keep optimizer = adam
+lr = 0.1: best val accuracy 0.1270 (epoch 39)
+lr = 0.01: best val accuracy 0.4800 (epoch 37)
+lr = 0.001: best val accuracy 0.5080 (epoch 30)
+lr = 0.0001: best val accuracy 0.3620 (epoch 37)
+-> keep lr = 0.001
+scheduler = none: best val accuracy 0.5090 (epoch 39)
+scheduler = step: best val accuracy 0.4170 (epoch 20)
+scheduler = cosine: best val accuracy 0.4730 (epoch 25)
+-> keep scheduler = none
+momentum = 0: best val accuracy 0.5210 (epoch 30)
+momentum = 0.9: best val accuracy 0.5090 (epoch 36)
+momentum = 0.95: best val accuracy 0.5070 (epoch 30)
+-> keep momentum = 0
+weight_decay = 0: best val accuracy 0.5030 (epoch 30)
+weight_decay = 0.0001: best val accuracy 0.4900 (epoch 25)
+weight_decay = 0.001: best val accuracy 0.4790 (epoch 37)
+-> keep weight_decay = 0
+depth = 2: best val accuracy 0.5140 (epoch 30)
+depth = 3: best val accuracy 0.6380 (epoch 37)
+depth = 4: best val accuracy 0.6640 (epoch 38)
+-> keep depth = 4
+width = 16: best val accuracy 0.5350 (epoch 37)
+width = 32: best val accuracy 0.6230 (epoch 40)
+width = 64: best val accuracy 0.6340 (epoch 22)
+-> keep width = 64
+dropout = 0: best val accuracy 0.6280 (epoch 40)
+dropout = 0.1: best val accuracy 0.6310 (epoch 23)
+dropout = 0.3: best val accuracy 0.6190 (epoch 23)
+-> keep dropout = 0.1
+activation = relu: best val accuracy 0.6190 (epoch 39)
+activation = tanh: best val accuracy 0.5520 (epoch 39)
+activation = sigmoid: best val accuracy 0.4330 (epoch 37)
+-> keep activation = relu
+pass 2 raised the best val accuracy by 0.3790
+
+====== CNN search pass 3 ======
+optimizer = sgd: best val accuracy 0.1160 (epoch 1)
+optimizer = adam: best val accuracy 0.6340 (epoch 36)
+-> keep optimizer = adam
+lr = 0.1: best val accuracy 0.1000 (epoch 1)
+lr = 0.01: best val accuracy 0.1000 (epoch 1)
+lr = 0.001: best val accuracy 0.6390 (epoch 32)
+lr = 0.0001: best val accuracy 0.4940 (epoch 40)
+-> keep lr = 0.001
+scheduler = none: best val accuracy 0.6310 (epoch 40)
+scheduler = step: best val accuracy 0.5810 (epoch 23)
+scheduler = cosine: best val accuracy 0.6310 (epoch 33)
+-> keep scheduler = none
+momentum = 0: best val accuracy 0.6340 (epoch 20)
+momentum = 0.9: best val accuracy 0.6420 (epoch 35)
+momentum = 0.95: best val accuracy 0.6310 (epoch 39)
+-> keep momentum = 0.9
+weight_decay = 0: best val accuracy 0.6300 (epoch 31)
+weight_decay = 0.0001: best val accuracy 0.6310 (epoch 20)
+weight_decay = 0.001: best val accuracy 0.6310 (epoch 40)
+-> keep weight_decay = 0.0001
+depth = 2: best val accuracy 0.4930 (epoch 37)
+depth = 3: best val accuracy 0.6180 (epoch 39)
+depth = 4: best val accuracy 0.6320 (epoch 26)
+-> keep depth = 4
+width = 16: best val accuracy 0.5090 (epoch 39)
+width = 32: best val accuracy 0.6020 (epoch 36)
+width = 64: best val accuracy 0.6480 (epoch 33)
+-> keep width = 64
+dropout = 0: best val accuracy 0.6390 (epoch 36)
+dropout = 0.1: best val accuracy 0.6540 (epoch 39)
+dropout = 0.3: best val accuracy 0.6540 (epoch 27)
+-> keep dropout = 0.1
+activation = relu: best val accuracy 0.6370 (epoch 35)
+activation = tanh: best val accuracy 0.5570 (epoch 39)
+activation = sigmoid: best val accuracy 0.3870 (epoch 38)
+-> keep activation = relu
+pass 3 raised the best val accuracy by 0.0180
+
+best CNN config after 3 passes: {'model': 'cnn', 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': 10, 'optimizer': 'adam', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.0001, 'depth': 4, 'width': 64, 'dropout': 0.1, 'activation': 'relu'}  (val accuracy 0.6370)
+
+====== training the CNN ======
+
+====== seed 0 ======
+best validation epoch 39: train accuracy 0.8422, test accuracy 0.6300
+
+====== seed 1 ======
+best validation epoch 28: train accuracy 0.7742, test accuracy 0.6100
+
+====== seed 2 ======
+best validation epoch 39: train accuracy 0.7960, test accuracy 0.6220
+Saved figures/train_cnn_curves.png
+
+test accuracy over seeds (0, 1, 2)
+linear: 0.2670 ± 0.0053   (122,890 parameters)
+MLP:    0.3080 ± 0.0046   (12,594,186 parameters)
+CNN:    0.6207 ± 0.0101   (113,226 parameters)
+CNN train accuracy: 0.8041 ± 0.0347
+Saved figures/train_cnn_filters.png
+
+====== CNN on test images shifted to the right (MLP for comparison) ======
+shift 0 pixels: MLP 0.3080 ± 0.0046   CNN 0.6207 ± 0.0101
+shift 1 pixels: MLP 0.3040 ± 0.0026   CNN 0.6180 ± 0.0082
+shift 2 pixels: MLP 0.2997 ± 0.0060   CNN 0.6190 ± 0.0075
+shift 3 pixels: MLP 0.2927 ± 0.0032   CNN 0.6187 ± 0.0032
+shift 4 pixels: MLP 0.2890 ± 0.0020   CNN 0.6173 ± 0.0058
+shift 5 pixels: MLP 0.2887 ± 0.0025   CNN 0.6077 ± 0.0116
+shift 6 pixels: MLP 0.2933 ± 0.0040   CNN 0.6067 ± 0.0064
+shift 7 pixels: MLP 0.2917 ± 0.0049   CNN 0.6040 ± 0.0122
+shift 8 pixels: MLP 0.2913 ± 0.0123   CNN 0.5960 ± 0.0135
+Saved figures/train_cnn_shift.png
+
+====== CNN on permuted pixels, retrained from scratch ======
+
+====== seed 0 ======
+best validation epoch 34: train accuracy 0.3423, test accuracy 0.3130
+
+====== seed 1 ======
+best validation epoch 34: train accuracy 0.3542, test accuracy 0.3080
+
+====== seed 2 ======
+best validation epoch 38: train accuracy 0.3652, test accuracy 0.3100
+
+test accuracy over seeds (0, 1, 2), normal -> permuted pixels
+MLP: 0.3080 ± 0.0046 -> 0.3163 ± 0.0006
+CNN: 0.6207 ± 0.0101 -> 0.3103 ± 0.0025
+CNN permuted train accuracy: 0.3539 ± 0.0115
+Saved results/train_cnn.json

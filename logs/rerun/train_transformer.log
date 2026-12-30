@@ -1,0 +1,73 @@
+Matplotlib is building the font cache; this may take a moment.
+
+====== pretraining the CNN on the classes, seed 0 ======
+best validation epoch 39: validation accuracy 0.6410
+start config {'lr': 0.001, 'd_model': 64, 'n_layers': 1}: best val BLEU-4 14.68
+
+====== transformer search pass 1 ======
+lr = 0.001: best val BLEU-4 16.67 (epoch 36, 2.9 min)
+lr = 0.0003: best val BLEU-4 16.04 (epoch 26, 2.2 min)
+lr = 0.0001: best val BLEU-4 13.13 (epoch 31, 2.6 min)
+-> keep lr = 0.001
+d_model = 64: best val BLEU-4 15.91 (epoch 9, 1.0 min)
+d_model = 128: best val BLEU-4 15.45 (epoch 3, 0.6 min)
+d_model = 256: best val BLEU-4 16.35 (epoch 17, 1.7 min)
+-> keep d_model = 256
+n_layers = 1: best val BLEU-4 16.70 (epoch 10, 1.2 min)
+n_layers = 2: best val BLEU-4 17.20 (epoch 4, 0.9 min)
+n_layers = 4: best val BLEU-4 16.31 (epoch 7, 1.6 min)
+-> keep n_layers = 2
+pass 1 raised the best val BLEU-4 by 2.52
+
+====== transformer search pass 2 ======
+lr = 0.001: best val BLEU-4 16.99 (epoch 4, 0.9 min)
+lr = 0.0003: best val BLEU-4 16.29 (epoch 13, 1.7 min)
+lr = 0.0001: best val BLEU-4 16.45 (epoch 23, 2.7 min)
+-> keep lr = 0.001
+d_model = 64: best val BLEU-4 16.33 (epoch 10, 1.4 min)
+d_model = 128: best val BLEU-4 17.61 (epoch 14, 1.7 min)
+d_model = 256: best val BLEU-4 16.76 (epoch 4, 0.9 min)
+-> keep d_model = 128
+n_layers = 1: best val BLEU-4 15.73 (epoch 3, 0.6 min)
+n_layers = 2: best val BLEU-4 16.89 (epoch 14, 1.7 min)
+n_layers = 4: best val BLEU-4 16.13 (epoch 6, 1.4 min)
+-> keep n_layers = 2
+pass 2 raised the best val BLEU-4 by -0.30
+
+best transformer config after 2 passes: {'lr': 0.001, 'd_model': 128, 'n_layers': 2}  (val BLEU-4 16.89)
+
+====== final runs, seed 0 ======
+rnn: best val BLEU-4 14.90 (epoch 7), 0.8 min for 12 epochs
+transformer: best val BLEU-4 16.89 (epoch 14), 1.7 min for 19 epochs
+
+====== final runs, seed 1 ======
+rnn: best val BLEU-4 14.90 (epoch 2), 0.5 min for 7 epochs
+transformer: best val BLEU-4 16.28 (epoch 15), 1.8 min for 20 epochs
+
+====== final runs, seed 2 ======
+rnn: best val BLEU-4 16.06 (epoch 8), 0.9 min for 13 epochs
+transformer: best val BLEU-4 17.58 (epoch 14), 1.8 min for 19 epochs
+
+====== validation BLEU-4, mean ± std over seeds (0, 1, 2) ======
+setting     |        rnn        |    transformer   
+greedy      | 15.2850 ± 0.6685 | 16.9173 ± 0.6533
+beam 3      | 16.4576 ± 1.4784 | 18.3658 ± 0.3844
+beam 3 norm | 16.2772 ± 1.3214 | 17.8398 ± 0.1950
+beam 5      | 16.9363 ± 1.4680 | 18.9165 ± 0.5255
+beam 5 norm | 16.2494 ± 1.1803 | 17.9399 ± 0.3784
+
+====== test BLEU-4, mean ± std over seeds (0, 1, 2) ======
+setting     |        rnn        |    transformer   
+greedy      | 14.1735 ± 0.8133 | 15.3005 ± 0.4412
+beam 3      | 15.7032 ± 1.8298 | 18.0621 ± 0.3670
+beam 3 norm | 15.3493 ± 1.6354 | 17.5768 ± 0.6356
+beam 5      | 16.3158 ± 1.3702 | 17.8278 ± 0.3807
+beam 5 norm | 15.5668 ± 1.3674 | 17.3002 ± 0.7194
+
+====== rnn vs transformer, test, greedy, mean ± std over seeds (0, 1, 2) ======
+model       | parameters |      BLEU-4       |   class mention   |   train minutes   |  seconds / epoch 
+rnn         |  1,644,360 | 14.1735 ± 0.8133 | 0.5620 ± 0.0400 | 0.7117 ± 0.2137 | 4.0036 ± 0.0348
+transformer |  1,226,696 | 15.3005 ± 0.4412 | 0.6223 ± 0.0097 | 1.7820 ± 0.0548 | 5.5303 ± 0.0093
+Saved figures/train_transformer_curves.png
+Saved figures/train_transformer_attention.png
+Saved results/train_transformer.json

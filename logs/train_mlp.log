@@ -1,0 +1,78 @@
+Using cuda device
+start config: best val accuracy 0.3680
+
+====== search pass 1 ======
+depth = 1: best val accuracy 0.3680 (epoch 28)
+depth = 2: best val accuracy 0.3640 (epoch 40)
+depth = 3: best val accuracy 0.3170 (epoch 40)
+-> keep depth = 1
+width = 128: best val accuracy 0.3620 (epoch 31)
+width = 256: best val accuracy 0.3620 (epoch 25)
+width = 512: best val accuracy 0.3680 (epoch 28)
+width = 1024: best val accuracy 0.3810 (epoch 34)
+-> keep width = 1024
+dropout = 0: best val accuracy 0.3810 (epoch 34)
+dropout = 0.3: best val accuracy 0.3870 (epoch 34)
+dropout = 0.5: best val accuracy 0.3820 (epoch 30)
+-> keep dropout = 0.3
+activation = relu: best val accuracy 0.3870 (epoch 34)
+activation = tanh: best val accuracy 0.3400 (epoch 29)
+activation = sigmoid: best val accuracy 0.3410 (epoch 40)
+-> keep activation = relu
+pass 1 raised the best val accuracy by 0.0190
+
+====== search pass 2 ======
+optimizer = sgd: best val accuracy 0.3870 (epoch 34)
+optimizer = adam: best val accuracy 0.3210 (epoch 16)
+-> keep optimizer = sgd
+lr = 0.1: best val accuracy 0.2340 (epoch 5)
+lr = 0.01: best val accuracy 0.3580 (epoch 7)
+lr = 0.001: best val accuracy 0.3870 (epoch 34)
+lr = 0.0001: best val accuracy 0.3190 (epoch 39)
+-> keep lr = 0.001
+scheduler = none: best val accuracy 0.3870 (epoch 34)
+scheduler = step: best val accuracy 0.3590 (epoch 10)
+scheduler = cosine: best val accuracy 0.3760 (epoch 30)
+-> keep scheduler = none
+momentum = 0: best val accuracy 0.3870 (epoch 34)
+momentum = 0.9: best val accuracy 0.3620 (epoch 9)
+momentum = 0.95: best val accuracy 0.3450 (epoch 5)
+-> keep momentum = 0
+weight_decay = 0: best val accuracy 0.3870 (epoch 34)
+weight_decay = 0.0001: best val accuracy 0.3850 (epoch 34)
+weight_decay = 0.001: best val accuracy 0.3860 (epoch 34)
+-> keep weight_decay = 0
+depth = 1: best val accuracy 0.3870 (epoch 34)
+depth = 2: best val accuracy 0.3560 (epoch 39)
+depth = 3: best val accuracy 0.2840 (epoch 40)
+-> keep depth = 1
+width = 128: best val accuracy 0.3690 (epoch 24)
+width = 256: best val accuracy 0.3670 (epoch 22)
+width = 512: best val accuracy 0.3650 (epoch 32)
+width = 1024: best val accuracy 0.3870 (epoch 34)
+-> keep width = 1024
+dropout = 0: best val accuracy 0.3810 (epoch 34)
+dropout = 0.3: best val accuracy 0.3870 (epoch 34)
+dropout = 0.5: best val accuracy 0.3820 (epoch 30)
+-> keep dropout = 0.3
+activation = relu: best val accuracy 0.3870 (epoch 34)
+activation = tanh: best val accuracy 0.3400 (epoch 29)
+activation = sigmoid: best val accuracy 0.3410 (epoch 40)
+-> keep activation = relu
+pass 2 raised the best val accuracy by 0.0000
+
+best config after 2 passes: {'model': 'mlp', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': 10, 'depth': 1, 'width': 1024, 'dropout': 0.3, 'activation': 'relu'}  (val accuracy 0.3870)
+
+====== seed 0 ======
+best validation epoch 34: train accuracy 0.5774, test accuracy 0.3030
+
+====== seed 1 ======
+best validation epoch 23: train accuracy 0.5003, test accuracy 0.3120
+
+====== seed 2 ======
+best validation epoch 14: train accuracy 0.4348, test accuracy 0.3090
+
+Saved figures/train_mlp_curves_seeds.png and figures/train_mlp_curves_mean.png
+train accuracy over seeds (0, 1, 2): 0.5042 ± 0.0714
+test accuracy over seeds (0, 1, 2): 0.3080 ± 0.0046
+Saved results/train_mlp.json

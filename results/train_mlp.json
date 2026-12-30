@@ -1,0 +1,33 @@
+{
+  "best_config": {
+    "model": "mlp",
+    "optimizer": "sgd",
+    "lr": 0.001,
+    "scheduler": "none",
+    "momentum": 0,
+    "weight_decay": 0,
+    "batch_size": 64,
+    "normalize": true,
+    "flip": false,
+    "patience": 10,
+    "depth": 1,
+    "width": 1024,
+    "dropout": 0.3,
+    "activation": "relu"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train_accs": [
+    0.5773845911026001,
+    0.5003076791763306,
+    0.43476924300193787
+  ],
+  "test_accs": [
+    0.30300000309944153,
+    0.31200000643730164,
+    0.3089999854564667
+  ]
+}

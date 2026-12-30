@@ -1,0 +1,39 @@
+class mention accuracy of the first real test caption: 0.9680
+
+====== MLP encoder, seed 0 ======
+classification test accuracy 0.3030
+frozen: val BLEU-4 10.84, test BLEU-4 9.81, class mention 0.2700 (best epoch 1)
+joint: val BLEU-4 10.06, test BLEU-4 9.44, class mention 0.2730 (best epoch 2)
+
+====== MLP encoder, seed 1 ======
+classification test accuracy 0.3120
+frozen: val BLEU-4 11.77, test BLEU-4 9.78, class mention 0.2840 (best epoch 2)
+joint: val BLEU-4 10.88, test BLEU-4 8.26, class mention 0.2410 (best epoch 4)
+
+====== MLP encoder, seed 2 ======
+classification test accuracy 0.3090
+frozen: val BLEU-4 11.18, test BLEU-4 9.21, class mention 0.2740 (best epoch 1)
+joint: val BLEU-4 10.19, test BLEU-4 9.56, class mention 0.2660 (best epoch 3)
+
+====== CNN encoder, seed 0 ======
+classification test accuracy 0.6150
+frozen: val BLEU-4 15.23, test BLEU-4 14.05, class mention 0.6050 (best epoch 2)
+joint: val BLEU-4 14.96, test BLEU-4 14.44, class mention 0.5950 (best epoch 7)
+
+====== CNN encoder, seed 1 ======
+classification test accuracy 0.6070
+frozen: val BLEU-4 15.17, test BLEU-4 14.36, class mention 0.5800 (best epoch 5)
+joint: val BLEU-4 15.25, test BLEU-4 14.13, class mention 0.5440 (best epoch 2)
+
+====== CNN encoder, seed 2 ======
+classification test accuracy 0.6090
+frozen: val BLEU-4 15.47, test BLEU-4 14.50, class mention 0.5740 (best epoch 1)
+joint: val BLEU-4 15.91, test BLEU-4 14.38, class mention 0.5710 (best epoch 4)
+
+encoder |   mode | parameters |  trainable |  classifier acc   |    val BLEU-4     |    test BLEU-4    |   class mention  
+    mlp | frozen | 14,361,480 |  1,777,544 | 0.3080 ± 0.0046 | 11.2621 ± 0.4681 | 9.5974 ± 0.3375 | 0.2760 ± 0.0072
+    mlp |  joint | 14,361,480 | 14,361,480 | 0.3080 ± 0.0046 | 10.3748 ± 0.4385 | 9.0877 ± 0.7162 | 0.2600 ± 0.0168
+    cnn | frozen |  1,644,360 |  1,531,784 | 0.6103 ± 0.0042 | 15.2908 ± 0.1620 | 14.3037 ± 0.2343 | 0.5863 ± 0.0164
+    cnn |  joint |  1,644,360 |  1,644,360 | 0.6103 ± 0.0042 | 15.3731 ± 0.4857 | 14.3173 ± 0.1629 | 0.5700 ± 0.0255
+Saved figures/compare_encoders.png
+Saved results/compare_encoders.json

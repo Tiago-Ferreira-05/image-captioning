@@ -1,0 +1,144 @@
+====== split sizes and class distribution ======
+class              train  validation        test
+airplane             650         100         100
+bus                  650         100         100
+cat                  650         100         100
+dog                  650         100         100
+elephant             650         100         100
+giraffe              650         100         100
+horse                650         100         100
+motorcycle           650         100         100
+train                650         100         100
+truck                650         100         100
+total               6500        1000        1000
+
+====== normalization statistics for the training set ======
+R: mean = 0.4634    std = 0.2585
+G: mean = 0.4530    std = 0.2571
+B: mean = 0.4173    std = 0.2713
+Using cuda device
+
+====== search: 108 configs ======
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2310 (epoch 2)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2480 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2410 (epoch 5)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2340 (epoch 3)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2340 (epoch 28)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2400 (epoch 37)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2480 (epoch 20)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2300 (epoch 32)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2440 (epoch 32)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2490 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2570 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2410 (epoch 5)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2340 (epoch 3)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2320 (epoch 7)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2350 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2310 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2520 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2300 (epoch 13)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2350 (epoch 2)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2250 (epoch 25)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2350 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2370 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2170 (epoch 14)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2390 (epoch 13)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2340 (epoch 2)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2280 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.1, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2470 (epoch 29)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2620 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2620 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2590 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2390 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2370 (epoch 1)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2450 (epoch 2)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2450 (epoch 30)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2310 (epoch 29)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2300 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2830 (epoch 26)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2830 (epoch 26)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2840 (epoch 26)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2390 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2370 (epoch 1)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2450 (epoch 2)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2330 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2360 (epoch 14)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2370 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2680 (epoch 25)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2680 (epoch 25)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2680 (epoch 25)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2430 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2370 (epoch 1)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2290 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2290 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2230 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.01, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2280 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3200 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3200 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2760 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2760 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2760 (epoch 4)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2580 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2580 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2570 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3200 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3200 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2810 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2810 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2810 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2670 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2670 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2670 (epoch 11)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3160 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3160 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3160 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2780 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2780 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2760 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2470 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2480 (epoch 10)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2520 (epoch 16)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3110 (epoch 22)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3110 (epoch 22)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3110 (epoch 22)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'none', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2880 (epoch 22)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2880 (epoch 22)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.2880 (epoch 19)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3190 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'step', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3060 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3120 (epoch 23)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3120 (epoch 23)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3120 (epoch 23)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3180 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3180 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.9, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3180 (epoch 8)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3150 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.0001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3150 (epoch 9)
+{'model': 'linear', 'optimizer': 'sgd', 'lr': 0.0001, 'scheduler': 'cosine', 'momentum': 0.95, 'weight_decay': 0.001, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  best val accuracy 0.3150 (epoch 9)
+best config: {'model': 'linear', 'optimizer': 'sgd', 'lr': 0.001, 'scheduler': 'none', 'momentum': 0, 'weight_decay': 0, 'batch_size': 64, 'normalize': True, 'flip': False, 'patience': None}  (val accuracy 0.3200)
+
+====== seed 0 ======
+best validation epoch 10: train accuracy 0.4537, test accuracy 0.2630
+
+====== seed 1 ======
+best validation epoch 7: train accuracy 0.4217, test accuracy 0.2730
+
+====== seed 2 ======
+best validation epoch 7: train accuracy 0.4094, test accuracy 0.2650
+
+Saved figures/train_linear_curves_seeds.png and figures/train_linear_curves_mean.png
+train accuracy over seeds (0, 1, 2): 0.4283 ± 0.0229
+test accuracy over seeds (0, 1, 2): 0.2670 ± 0.0053
+Saved results/train_linear.json
