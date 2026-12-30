@@ -40,7 +40,9 @@ captions. These scores use greedy decoding, so they are lower than in the table.
 The Transformer sees the photo as an 8×8 grid of regions. For each word it writes, it gives every
 region a weight, and we can draw those weights over the photo.
 
-![Four test photos, each repeated once per word of its caption, with the regions the model attends to in white. For "cat" and "elephant" the bright area is on the animal.](figures/rerun/train_transformer_attention.png)
+![Four test photos, each repeated once per word of its caption, with the regions the model attends to in white. For "cat" and "elephant" the bright area is on the animal.](figures/train_transformer_attention.png)
+
+*Attention of the Transformer from our second training run, for four test photos.*
 
 For "cat" and "elephant", the brightest area is on the animal. For later words such as "in the
 background", the attention moves to the ground and the borders of the photo.
@@ -82,12 +84,12 @@ To repeat every experiment, which takes about two hours on an RTX 4070 Ti:
 
 ```bash
 ./run_all.sh                                  # all experiments, in order
-./run_all.sh train_gru compare_decoding       # or only the ones you name
+./run_all.sh train_gru compare_decoding       # only the ones you name, once the earlier ones have run
 ```
 
-Run the commands from the repository root. Each experiment reads the results of earlier ones from
-`results/` and overwrites its own. `compare_decoding` also needs the models that `train_gru` saves, which
-are not in the repository. Even with the same seeds, scores change a little between runs on a GPU.
+Run the commands from the repository root. The first time, run the experiments in order, because each one
+reads the results of earlier ones. They write scores to `results/`, figures to `figures/` and printed output
+to `logs/`. Even with the same seeds, scores change a little between runs on a GPU.
 
 ## Code
 
@@ -112,10 +114,6 @@ Each script in `experiments/` answers one question:
 | `compare_decoding` | Greedy decoding or beam search? |
 | `pretrained_encoder` | How much does ResNet-18 help? |
 
-`results/`, `logs/` and `figures/` hold the output of the runs behind the scores in the report. We ran
-the CNN and Transformer experiments a second time, and their `rerun/` folders hold that output, with the
-attention figure above and a test of circular padding.
-
 ## Credits
 
 The course staff wrote `data.py`, `load_data.py`, `train.py` and `metrics.py`, which are unchanged. The
@@ -123,6 +121,6 @@ MIT license covers our code and not those four files.
 
 The photos and captions are from COCO, in a 64×64 version called
 [COCO-Dominant10-64](https://huggingface.co/datasets/M1keR/coco-dominant10-64). The captions are under CC
-BY 4.0. Each photo keeps its own Creative Commons license, and some do not allow commercial use.
-[`figures/CREDITS.md`](figures/CREDITS.md) lists the photos shown here. The figures use the Latin Modern
-fonts, whose license is in `fonts/`.
+BY 4.0. Each photo keeps its own Creative Commons license, and some do not allow commercial use. The
+dataset lists the license and Flickr source of every photo, including the ones shown here. The figures use
+the Latin Modern fonts, whose license is in `fonts/`.

@@ -4,4 +4,9 @@ data/
 checkpoints/
 *.pt
 *.pth
-logs/done/
+logs/
+results/
+figures/*
+!figures/train_gru_examples.png
+!figures/pretrained_encoder.png
+!figures/train_transformer_attention.png
