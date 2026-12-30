@@ -11,7 +11,9 @@ pretrained ResNet-18.
 row some of its worst mistakes. The photos are 64×64 pixels, as the model sees them.*
 
 Course project by Lourenço Reis, Matilde Silva and Tiago Ferreira (Deep Learning, Instituto Superior
-Técnico, 2026/27). The full write-up is in [`report.pdf`](report.pdf).
+Técnico, 2026/27). The work follows the
+course assignment in [`project_guide.pdf`](project_guide.pdf), and our full write-up is in
+[`report.pdf`](report.pdf).
 
 ## Results
 
@@ -116,8 +118,8 @@ Each script in `experiments/` answers one question:
 
 ## Credits
 
-The course staff wrote `data.py`, `load_data.py`, `train.py` and `metrics.py`, which are unchanged. The
-MIT license covers our code and not those four files.
+The course staff wrote `project_guide.pdf`, `data.py`, `load_data.py`, `train.py` and `metrics.py`, which
+are unchanged. The MIT license covers our code and not those five files.
 
 The photos and captions are from COCO, in a 64×64 version called
 [COCO-Dominant10-64](https://huggingface.co/datasets/M1keR/coco-dominant10-64). The captions are under CC
